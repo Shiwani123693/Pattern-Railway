@@ -199,8 +199,8 @@ const [levelIndex, setLevelIndex] = useState(0);
         <div className="brand">
           <span className="brand-mark" style={{ fontSize:100 , margin:4 }}><img src={logo} style={{height:100}}/></span>
           <div style={{  marginLeft:4 }}>
-            <h1  style={{fontSize:70 , color:"#C8A96B" }}> Pattern Railway</h1>
-            <p className="tagline" style={{color:"#8b7549" , fontSize:30}}>Read the pattern. Repair the line. Send the train home.</p>
+            <h1  style={{fontSize:50 , color:"#C8A96B" }}> Pattern Railway</h1>
+            <p className="tagline" style={{color:"#8b7549" , fontSize:20}}>Read the pattern. Repair the line. Send the train home.</p>
           </div>
           {/* RIGHT SIDE 3D TRAIN */}
                     <div className="col-md-5 d-none d-md-block pe-4">
