@@ -1,0 +1,50 @@
+
+
+.nav-home-link {
+  font-family: "Nunito", "Segoe UI", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #16213e !important;
+  padding: 8px 14px;
+  border-radius: 999px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.nav-home-link:hover {
+  background: #fff3e4;
+  color: #b25e22 !important;
+}
+.nav-home-link.active,
+.nav-home-link[aria-current="page"] {
+  background: #ffe6cf;
+  color: #b25e22 !important;
+}
+
+.play-game-btn {
+  font-family: "Fredoka", "Baloo 2", ui-rounded, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #3a1c02 !important;
+  text-decoration: none;
+  background: linear-gradient(135deg, #f7b979, #f0924d);
+  padding: 9px 20px;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(240, 146, 77, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  white-space: nowrap;
+}
+.play-game-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(240, 146, 77, 0.4);
+  color: #3a1c02 !important;
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    margin-top: 12px;
+    align-items: flex-start !important;
+  }
+  .play-game-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

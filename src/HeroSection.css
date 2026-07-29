@@ -1,0 +1,240 @@
+
+html, body, #root {
+  width: 100%;
+  overflow-x: hidden;
+}
+* {
+  box-sizing: border-box;
+}
+.page-fluid {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-left: clamp(16px, 4vw, 64px);
+  padding-right: clamp(16px, 4vw, 64px);
+}
+
+h1, h2, h3, .box, .level-chip, .stat-value, .step-title,
+.section-title, .pattern-chip-label, .start-btn {
+  font-family: "Fredoka", "Baloo 2", ui-rounded, sans-serif;
+}
+
+p, .hero-card-copy, .step-desc, .rating-text, .stat-label {
+  font-family: "Nunito", "Segoe UI", sans-serif;
+}
+
+
+.rating-row {
+  margin-top: 14px;
+}
+.rating-star {
+  color: #f0924d;
+  font-size: 15px;
+}
+.rating-text {
+  margin-left: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #7c7f95;
+}
+
+
+.hero-card-title {
+  color: #ffffff;
+  font-size: 2.4rem;
+  margin-bottom: 4px;
+}
+
+.level-chips {
+  margin: 6px 0 14px;
+}
+.level-chip {
+  background: rgba(255, 255, 255, 0.85);
+  color: #b25e22;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 5px 14px;
+  border-radius: 999px;
+}
+.level-chip--muted {
+  background: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+}
+
+.hero-card-copy {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 40ch;
+}
+
+.start-btn {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.start-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 24px rgba(240, 146, 77, 0.35);
+}
+
+.start-btn--outline {
+  background: transparent !important;
+  border: 2px solid #16213e !important;
+  color: #16213e !important;
+}
+.box:hover {
+  background: linear-gradient(135deg, #2F6F73, #7FB7BE, #E6A15C);
+  color: white;
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+.stats-strip {
+  background: linear-gradient(135deg, #ffe9d3, #ffd8b0);
+  border-radius: 20px;
+  padding: 28px 20px;
+  gap: 0;
+}
+.stat-item {
+  flex: 1 1 140px;
+  text-align: center;
+  padding: 10px 16px;
+  border-right: 2px solid rgba(255, 255, 255, 0.6);
+}
+.stat-item:last-child {
+  border-right: none;
+}
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #16213e;
+}
+.stat-label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #b25e22;
+}
+
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #b25e22;
+  background: #fff3e4;
+  border: 1px solid #f0c9a4;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.section-title {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #16213e;
+}
+
+
+.how-it-works-row {
+  margin: 0 0 10px;
+}
+.step-card {
+  position: relative;
+  background: #ffffff;
+  border: 2px solid #ffe6cf;
+  border-radius: 18px;
+  padding: 28px 18px 20px;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(240, 146, 77, 0.18);
+  border-color: #f0924d;
+}
+.step-number {
+  position: absolute;
+  top: -14px;
+  left: 18px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f7b979, #f0924d);
+  color: #3a1c02;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  box-shadow: 0 4px 10px rgba(240, 146, 77, 0.4);
+}
+.step-icon {
+  font-size: 26px;
+  color: #f0924d;
+  margin: 10px 0 12px;
+}
+.step-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #16213e;
+  margin-bottom: 6px;
+}
+.step-desc {
+  font-size: 13.5px;
+  color: #7c7f95;
+  line-height: 1.5;
+  margin: 0;
+}
+
+
+.pattern-chip-row {
+  padding: 6px 0;
+}
+.pattern-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: #fff3e4;
+  border: 2px solid #f0c9a4;
+  border-radius: 16px;
+  padding: 16px 20px;
+  min-width: 96px;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+  cursor: default;
+}
+.pattern-chip:hover {
+  transform: translateY(-4px);
+  border-color: #f0924d;
+}
+.pattern-chip-glyph {
+  font-size: 20px;
+  color: #16213e;
+  letter-spacing: 1px;
+}
+.pattern-chip-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #b25e22;
+}
+
+
+.bottom-cta {
+  background: #fff8ef;
+  border: 2px dashed #f0c9a4;
+  border-radius: 20px;
+  padding: 40px 20px;
+}
+
+
+@media (max-width: 576px) {
+  .stat-item {
+    border-right: none;
+    flex: 1 1 45%;
+  }
+  .section-title { font-size: 1.5rem; }
+  .hero-card-title { font-size: 1.9rem; }
+}

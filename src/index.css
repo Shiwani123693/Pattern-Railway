@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap");
+
+* {
+  font-family: "Fredoka", sans-serif !important;
+}
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+.bg-colour {
+  border-color: #e5cb90;
+}
+.navbar {
+  background-color: #ffffff !important;
+}
+.hero-card {
+  background: linear-gradient(135deg, #fecc9b 0%, #f6e2c8 55%, #f6e2c8 100%);
+  border-radius: 25px;
+  height: 500px;
+  width: 700px;
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.06),
+    0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.hero-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.box {
+  height: 50px;
+  width: 400px;
+  background-color: #f2c49b;
+  border-radius: 1rem;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  font-size: 1.5rem;
+  align-content: center;
+  font-weight: 200;
+
+  border: none;
+}
+
+.box:hover {
+  background: linear-gradient(135deg, #2f6f73, #7fb7be, #e6a15c);
+  color: white;
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.box:active {
+  transform: scale(0.97);
+}
+
+.box:hover button {
+  background: white;
+  color: #2f6f73;
+}
+.start-btn {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  gap: 10px; /* space between emoji + text */
+
+  width: 100%;
+  height: 80px; /* adjust as needed */
+
+  background: #e3b88f;
+  border-radius: 20px;
+  border: none;
+
+  font-size: 20px;
+}
