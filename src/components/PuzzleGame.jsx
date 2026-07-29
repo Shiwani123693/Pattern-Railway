@@ -258,7 +258,7 @@ const [levelIndex, setLevelIndex] = useState(0);
               }}
               aria-hidden="true"
             >
-              🚂
+              🚉
             </div>
             <div className="sleeper-row" style={{ "--count": trackLen }}>
               {level.track.map((_, i) => (
